@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1769694335 source:c:\users\one tech dz\onedrive\bureau\subscriber_management\djaiti_kaouther et  hassouna_sara  groupe 03\subscriber management\library.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<strings.h>
+	"projet.h"
+
+1769694335 c:\users\one tech dz\onedrive\bureau\subscriber_management\djaiti_kaouther et  hassouna_sara  groupe 03\subscriber management\projet.h
+	<stdbool.h>
+
+1769694335 source:c:\users\one tech dz\onedrive\bureau\subscriber_management\djaiti_kaouther et  hassouna_sara  groupe 03\subscriber management\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"projet.h"
+
